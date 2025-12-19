@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body class="gradient">
+
+<div class="glass dashboard fade-in">
+
+  <div id="welcomePopup" class="popup">
+    <h2 class="glow">Welcome!</h2>
+    <p>Keep smashing your goals 🚀</p>
+    <button onclick="closePopup()" class="btn neon">Let's Go</button>
+  </div>
+
+  <h2 class="glow">Your Goals</h2>
+
+  <form action="/add-goal" method="POST" class="goal-form">
+    <input name="goalText" placeholder="Enter a new goal..." required>
+    <input type="hidden" name="userId" id="userId">
+    <button class="btn neon">Add</button>
+  </form>
+
+  <ul id="goalList"></ul>
+</div>
+
+<script>
+  function closePopup(){
+    document.getElementById("welcomePopup").style.display="none";
+  }
+  window.onload = () => {
+    setTimeout(()=>{ document.getElementById("welcomePopup").style.display="flex"; },500);
+
+    const params = new URLSearchParams(window.location.search);
+    const userId = params.get("userId");
+    document.getElementById("userId").value = userId;
+
+    fetch(`/goals/${userId}`)
+      .then(res => res.json())
+      .then(goals => {
+        const list = document.getElementById("goalList");
+        list.innerHTML = "";
+
+        goals.forEach(g => {
+          const li = document.createElement("li");
+          li.className = "goal-card";
+
+          li.innerHTML = `
+            <span>${g.goalText}</span>
+            <span class="${g.status==='Completed'?'done':'pending'}">${g.status}</span>
+            <div class="actions">
+              ${g.status==='Pending'?`
+              <form action="/update-status" method="POST">
+                <input type="hidden" name="goalId" value="${g._id}">
+                <input type="hidden" name="userId" value="${userId}">
+                <button class="small success">✔</button>
+              </form>`:""}
+              <form action="/delete-goal" method="POST">
+                <input type="hidden" name="goalId" value="${g._id}">
+                <input type="hidden" name="userId" value="${userId}">
+                <button class="small danger">🗑</button>
+              </form>
+            </div>
+          `;
+          list.appendChild(li);
+        });
+
+        // CONFETTI FOR NEW COMPLETED GOALS
+        document.querySelectorAll(".success").forEach(btn=>{
+          btn.addEventListener("click",()=>{
+            setTimeout(()=>{ confetti({particleCount:100, spread:70, origin:{y:0.6}}); },300);
+          });
+        });
+      });
+  };
+</script>
+
+</body>
+</html>

@@ -1,0 +1,332 @@
+* {
+  box-sizing: border-box;
+}
+.violet-btn {
+  background: #9b59b6; /* violet color */
+  color: white;
+  box-shadow: 0 0 15px #9b59b6;
+  transition: 0.3s;
+}
+
+.violet-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px #9b59b6;
+}
+
+body.gradient {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.glass {
+  background: rgba(133, 91, 91, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.hero {
+  text-align: center;
+  width: 420px;
+}
+
+.card {
+  width: 350px;
+  text-align: center;
+}
+
+.dashboard {
+  width: 500px;
+}
+
+input {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+.btn {
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  margin: 10px;
+  transition: 0.3s;
+}
+
+.neon {
+  background: #d59cdd;
+  color: black;
+  box-shadow: 0 0 15px #cf9bc8;
+}
+
+.neon:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 30px #da62c6;
+}
+
+.outline {
+  border: 2px solid rgb(183, 195, 127);
+  color: rgb(195, 214, 117);
+  background: transparent;
+}
+
+.fade-in {
+  animation: fade 1.2s ease;
+}
+
+.slide-up {
+  animation: slide 1s ease;
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide {
+  from { transform: translateY(50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.goal-card {
+  background: rgba(0,0,0,0.3);
+  margin: 15px;
+  padding: 15px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.done {
+  color: #00ff99;
+}
+
+.pending {
+  color: #ffcc00;
+}
+
+.actions {
+  display: flex;
+}
+
+.small {
+  border-radius: 50%;
+  padding: 8px;
+  margin-left: 5px;
+}
+
+.success {
+  background: #00ff99;
+}
+
+.danger {
+  background: #ff4d4d;
+}
+
+.glow {
+  text-shadow: 0 0 20px rgb(203, 127, 176);
+}
+
+.home-bg {
+  min-height: 100vh;
+  background: url('aa.jpg') no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgb(218, 149, 236);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Center container */
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* Hero Glass Box */
+.hero {
+  width: 450px;
+  text-align: center;
+  padding: 50px 40px;
+  border-radius: 25px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 1.2rem;
+  margin: 15px 0 30px;
+}
+
+/* Icon in title */
+.hero .icon {
+  width: 40px;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+/* Button Group */
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Buttons */
+.btn {
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  font-size: 1.1rem;
+  transition: 0.3s;
+}
+
+/* Neon Buttons */
+.neon {
+  background: #d198e3;
+  color: black;
+  box-shadow: 0 0 15px #b781b9;
+}
+
+.neon:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 30px #9b78a9;
+}
+
+/* Outline Buttons */
+.outline {
+  border: 2px solid rgb(122, 89, 122);
+  color: rgb(193, 110, 193);
+  background: transparent;
+}
+
+.outline:hover {
+  transform: scale(1.05);
+  background: rgba(255,255,255,0.1);
+}
+
+/* Glow Text */
+.glow {
+  text-shadow: 0 0 20px rgb(214, 118, 214);
+}
+
+/* Fade-in animation */
+.fade-in {
+  animation: fade 1.2s ease;
+}
+*{box-sizing:border-box;}
+
+body.gradient{
+  min-height:100vh;
+  background: linear-gradient(135deg,#667eea,#764ba2);
+  display:flex; justify-content:center; align-items:center;
+  color:white; font-family:'Segoe UI',sans-serif;
+}
+
+.glass{
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.3);
+}
+/* Body gradient text color */
+body.gradient {
+  color: #e74c3c; /* main red font color */
+}
+
+/* Hero title and subtitle */
+.hero h1, .hero h2, .hero h3, .subtitle {
+  color: #e74c3c;
+}
+
+/* Inputs placeholder text */
+input::placeholder {
+  color: #ff9999;
+}
+
+/* Goal card text */
+.goal-card span, .done, .pending {
+  color: #e74c3c;
+}
+
+/* Card & dashboard text */
+.card, .dashboard {
+  color: #e74c3c;
+}
+
+/* Buttons text */
+.btn, button, .violet-btn, .neon, .outline {
+  color: white; /* keep button text readable */
+}
+
+/* Glow text */
+.glow {
+  text-shadow: 0 0 20px #e74c3c;
+}
+
+/* Popups text */
+.popup, .popup h1, .popup p {
+  color: #e74c3c;
+}
+.violet-btn, .neon, .outline, button {
+  background-color: #e74c3c !important;
+  color: white !important;
+  box-shadow: 0 0 15px #f1948a !important;
+}
+
+.violet-btn:hover, .neon:hover, button:hover {
+  background-color: #ff6666 !important;
+  box-shadow: 0 0 30px #c0392b !important;
+}
+
+.hero{text-align:center; width:420px;}
+.card{width:350px;text-align:center;}
+.dashboard{width:500px;}
+input{width:90%;padding:12px;margin:10px 0;border-radius:10px;border:none;outline:none;}
+.btn{padding:12px 25px;border-radius:30px;text-decoration:none;cursor:pointer;border:none;margin:10px;transition:0.3s;}
+.neon{background:#a279a5;color:black;box-shadow:0 0 15px #d8a6d6;}
+.neon:hover{transform:scale(1.1);box-shadow:0 0 30px #bf91ab;}
+.outline{border:2px solid rgb(213, 133, 201);color:rgb(255, 255, 255);background:transparent;}
+.fade-in{animation:fade 1.2s ease;}
+.slide-up{animation:slide 1s ease;}
+@keyframes fade{from{opacity:0;}to{opacity:1;}}
+@keyframes slide{from{transform:translateY(50px);opacity:0;}to{transform:translateY(0);opacity:1;}}
+.goal-card{background:rgba(0,0,0,0.3);margin:15px;padding:15px;border-radius:15px;display:flex;justify-content:space-between;align-items:center;}
+.done{color:#e18ec1;}
+.pending{color:#ffcc00;}
+.actions{display:flex;}
+.small{border-radius:50%;padding:8px;margin-left:5px;}
+.success{background:#95689b;}
+.danger{background:#ff4d4d;}
+.glow{text-shadow:0 0 20px rgb(196, 138, 179);}
+.popup{
+  position:fixed;top:0;left:0;right:0;bottom:0;
+  display:flex;justify-content:center;align-items:center;
+  background:rgba(0,0,0,0.7);flex-direction:column;
+  animation:fade 1s ease;z-index:999;
+}
+
+@keyframes fade {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
